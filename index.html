@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="MAGA — Кыргызстандагы премиум кафе. Өзгөчө даам, атмосфера жана тейлөө.">
+  <title>MAGA — Даамдын жаңы дүйнөсү</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true"><div class="loader-mark">MAGA</div></div>
+  <div class="cursor" id="cursor"></div>
+
+  <header class="header" id="header">
+    <a class="logo" href="#home" aria-label="MAGA башкы бет"><span>MAGA</span><small>RESTAURANT</small></a>
+    <nav class="nav" id="nav" aria-label="Негизги меню">
+      <a class="active" href="#home">Башкы бет</a><a href="#menu">Меню</a><a href="#about">Биз жөнүндө</a><a href="#gallery">Галерея</a><a href="#contact">Байланыш</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-button" id="cartButton" type="button" aria-label="Корзинаны ачуу"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.7 7H6.2M9 20h.01M18 20h.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span id="cartCount">0</span></button>
+      <button class="booking-header" type="button" data-scroll="#booking">Стол брондоо</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Менюну ачуу" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div><div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Бишкектеги премиум кафенин даамы</p>
+        <h1>ДААМДЫН<br><em>ЖАҢЫ ДҮЙНӨСҮ</em></h1>
+        <p class="hero-lead">Ар бир көз ирмем — өзгөчө даам.<br>Ар бир даам — өзүнчө окуя.</p>
+        <div class="hero-buttons"><a class="button button-gold" href="#menu">Менюну көрүү</a><button class="button button-outline" type="button" data-scroll="#booking">Стол брондоо</button></div>
+      </div>
+      <a class="scroll-cue" href="#menu" aria-label="Менюга өтүү"><span>СЫЙОО</span><i></i></a>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading reveal"><p class="eyebrow dark"><span></span> Тандооңуз үчүн</p><h2>Биздин өзгөчө <em>меню</em></h2></div>
+      <div class="filters reveal" id="filters">
+        <button class="active" type="button" data-category="баары">Баары</button><button type="button" data-category="негизги">Негизги тамактар</button><button type="button" data-category="пицца">Пицца</button><button type="button" data-category="бургер">Бургерлер</button><button type="button" data-category="десерт">Десерттер</button><button type="button" data-category="суусундук">Суусундуктар</button><button type="button" data-category="кофе">Кофе</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-image reveal"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=88" alt="MAGA ресторанынын ички көрүнүшү"><div class="experience-badge"><strong>12</strong><span>жылдан бери<br>даам менен</span></div></div>
+      <div class="about-copy reveal">
+        <p class="eyebrow dark"><span></span> Биз жөнүндө</p><h2>Ар бир маекке <em>мыйзамдуу</em> даам</h2>
+        <p class="lead">Биз жөн гана тамак сунуштабайбыз. Биз сизге өзгөчө атмосфера, унутулгус даам жана жагымдуу көз ирмем тартуулайбыз.</p>
+        <p>Жергиликтүү фермерлерден тандалган жаңы азыктарды изилденген техникалар менен бириктирип, ар бир табакка өзгөчө мүнөз кошобуз.</p>
+        <div class="features">
+          <article><b>01</b><div><h3>Сапаттуу азыктар</h3><p>Жаңы жана күн сайын тандалган</p></div></article>
+          <article><b>02</b><div><h3>Өзгөчө даам</h3><p>Шефтин автордук рецептери</p></div></article>
+          <article><b>03</b><div><h3>Жагымдуу атмосфера</h3><p>Ар бир маекке ылайык атмосфера</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading light reveal"><p class="eyebrow"><span></span> Галерея</p><h2>MAGA <em>атмосферасы</em></h2></div>
+      <div class="gallery-grid reveal" id="galleryGrid">
+        <figure class="gallery-tall" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=92"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=88" alt="Ресторан залы"></figure>
+        <figure data-full="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=92"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=88" alt="Автордук тамак"></figure>
+        <figure data-full="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1800&q=92"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=88" alt="Кафе кабинети"></figure>
+        <figure class="gallery-wide" data-full="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1800&q=92"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=88" alt="Премиум тейлөө"></figure>
+      </div>
+    </section>
+
+    <section class="section reasons-section">
+      <div class="section-heading reveal"><p class="eyebrow dark"><span></span> Аркасындагы көп адамдардын себеби</p><h2>Эмне үчүн <em>бизди тандайт?</em></h2></div>
+      <div class="reason-grid">
+        <article class="reason-card reveal"><span>01</span><div class="reason-icon">♜</div><h3>Профессионалдуу ашпозчулар</h3><p>Командабыз элиталык ресторандарда иштеп, ар бир табакка тактык кошот.</p></article>
+        <article class="reason-card reveal"><span>02</span><div class="reason-icon">♧</div><h3>Жаңы азыктар</h3><p>Жаңы жана сапаттуу азыктарды күн сайын тандап келтиребиз.</p></article>
+        <article class="reason-card reveal"><span>03</span><div class="reason-icon">◈</div><h3>Өзгөчө интерьер</h3><p>Минималисттик премиум атмосфера ар бир маекке ырахат берет.</p></article>
+        <article class="reason-card reveal"><span>04</span><div class="reason-icon">✦</div><h3>Жогорку тейлөө</h3><p>Жумшак, тез жана өзгөчөлөнгөн тейлөө ар бир конок үчүн.</p></article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-inner">
+        <div class="booking-copy reveal"><p class="eyebrow"><span></span> Өзүңүзгө ордунузду сактаңыз</p><h2>Көркөм кечени <em>баштаңыз</em></h2></div>
+        <form class="booking-form reveal" id="bookingForm">
+          <label>Күнү<input type="date" name="date" required></label><label>Убактысы<input type="time" name="time" required></label>
+          <label>Адамдардын саны<select name="guests" required><option value="">Тандоо</option><option>1 адам</option><option>2 адам</option><option>3 адам</option><option>4 адам</option><option>5 адам</option><option>6 адам</option><option>7+ адам</option></select></label>
+          <label>Аты-жөнү<input type="text" name="name" placeholder="Аты-жөнүңүз" required></label><label>Телефон номери<input type="tel" name="phone" placeholder="+996 ___ ___ ___" required></label>
+          <button class="button button-gold" type="submit">Столду брондоо</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section reviews-section">
+      <div class="section-heading reveal"><p class="eyebrow dark"><span></span> Коноктордун пикирлери</p><h2>Көз ирмемдер <em>жөнүндө сөздөр</em></h2></div>
+      <div class="review-wrap reveal">
+        <button class="review-arrow" id="prevReview" type="button" aria-label="Мурунку пикир">←</button>
+        <div class="review-track" id="reviewTrack">
+          <article class="review-card"><div class="stars">★★★★★</div><p>“MAGA — Бишкектеги эң кооз жана тынч жактын бири. Тамактар да, тейлөө да мыкты.”</p><div class="reviewer"><b>Алия Т.</b><span>Туруктуу конок</span></div></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“Жылы атмосфера, укмуштай пицца жана профессионалдуу команда. Ыйлап кеткен көрө турган көрүү.”</p><div class="reviewer"><b>Эржан К.</b><span>Конок</span></div></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“Ар бир детал тажрыйбаны сезет. Десерттердин даамы жана интерьердин стили өзүнчө атмосфера түзөт.”</p><div class="reviewer"><b>Мээрим С.</b><span>Туруктуу конок</span></div></article>
+        </div>
+        <button class="review-arrow" id="nextReview" type="button" aria-label="Кийинки пикир">→</button>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-info reveal">
+        <p class="eyebrow dark"><span></span> Байланыш</p><h2>Бизге <em>келиңиз</em></h2>
+        <div class="contact-list"><article><small>Дарек</small><p>Бишкек шаары, Чүй проспекти, 123</p></article><article><small>Телефон</small><a href="tel:+996700000000">+996 700 000 000</a></article><article><small>Иштөө убактысы</small><p>Күн сайын: 09:00 — 23:00</p></article></div>
+        <div class="social-links"><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://wa.me/996700000000" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+      </div>
+      <div class="map reveal"><iframe title="MAGA карта" src="https://www.openstreetmap.org/export/embed.html?bbox=74.5700%2C42.8450%2C74.6300%2C42.8750&amp;layer=mapnik&amp;marker=42.8600%2C74.6000" loading="lazy"></iframe></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><a class="logo" href="#home"><span>MAGA</span><small>RESTAURANT</small></a><p>Даамдын жана атмосферанын жаңы дүйнөсү.</p></div>
+      <div class="footer-col"><h3>Навигация</h3><a href="#home">Башкы бет</a><a href="#menu">Меню</a><a href="#about">Биз жөнүндө</a><a href="#gallery">Галерея</a></div>
+      <div class="footer-col"><h3>Байланыш</h3><a href="tel:+996700000000">+996 700 000 000</a><a href="mailto:hello@maga.kg">hello@maga.kg</a><p>Чүй проспекти, 123</p></div>
+      <div class="footer-col"><h3>Социалдык тармактар</h3><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/996700000000" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026. Бардык укуктар корголгон.</p><a href="#home">Жогорго ↑</a></div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header"><div><p>Сиздин тандооңуз</p><h2>Корзина</h2></div><button id="closeCart" type="button" aria-label="Жабуу">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer"><div class="cart-total"><span>Жалпы сумма</span><strong id="cartTotal">0 сом</strong></div><button class="button button-gold" id="checkoutButton" type="button">Заказ берүү</button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-panel"><button class="modal-close" type="button" data-close-modal aria-label="Жабуу">×</button><p class="eyebrow dark"><span></span> Заказды толтуруңуз</p><h2>Жеткирүү маалыматы</h2>
+      <form id="checkoutForm" class="checkout-form">
+        <label>Аты-жөнү<input type="text" name="name" placeholder="Аты-жөнүңүз" required></label><label>Телефон номери<input type="tel" name="phone" placeholder="+996 ___ ___ ___" required></label>
+        <label>Заказ түрү<select name="orderType" id="orderType" required><option value="алып кетүү">Алип кетүү</option><option value="жеткирүү">Жеткирүү</option></select></label>
+        <label id="addressField" class="hidden">Дарек<input type="text" name="address" placeholder="Көчө, үй, квартира"></label>
+        <label>Кошумча комментарий<textarea name="comment" rows="3" placeholder="Өзгөчө каалоолоруңуз"></textarea></label><button class="button button-gold" type="submit">Заказды ырастоо</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button type="button" id="closeLightbox" aria-label="Жабуу">×</button><img id="lightboxImage" alt="MAGA галерея сүрөтү"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span><div><strong>Заказыңыз кабыл алынды!</strong><p>Жакында сизге байланышабыз.</p></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
